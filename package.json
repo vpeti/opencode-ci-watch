@@ -31,11 +31,11 @@
     "@opencode/plugin": "latest"
   },
   "devDependencies": {
-    "@opencode/theme": "^2.3.2",
-    "@opentui/core": "^0.9.6",
-    "@opentui/solid": "^0.9.6",
-    "@types/node": "^26.6.6",
+    "@opencode/theme": "^2.6.6",
+    "@opentui/core": "^0.9.19",
+    "@opentui/solid": "^0.9.19",
+    "@types/node": "^26.6.12",
     "solid-js": "^1.9.20",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
